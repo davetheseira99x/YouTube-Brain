@@ -1,0 +1,83 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>YouTube Brain Settings</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="prefs.js" defer></script>
+</head>
+<body>
+  <div class="wrap settings-wrap">
+    <div class="panel">
+      <h1>Settings</h1>
+      <p class="muted">Your API key and reading preferences are stored in Chrome local extension storage on this browser profile.</p>
+
+      <div class="settings-section">
+        <h2>Gemini</h2>
+        <label>Gemini API key</label>
+        <input id="key" type="password" placeholder="Paste your Google AI Studio API key">
+        <div class="row section">
+          <button class="btn" id="saveKey">Save key</button>
+          <button class="btn secondary" id="show">Show / hide</button>
+        </div>
+        <div id="keyMsg" class="status section">Not checked yet.</div>
+      </div>
+
+      <div class="settings-section">
+        <h2>Reading appearance</h2>
+        <p class="muted">These settings affect the long-form analysis text in both the Library and side panel without changing the rest of the interface.</p>
+
+        <div class="settings-grid">
+          <div>
+            <label for="readerFont">Reading font</label>
+            <select id="readerFont">
+              <option value="system">System / Inter style</option>
+              <option value="georgia">Georgia / serif</option>
+              <option value="verdana">Verdana</option>
+              <option value="arial">Arial</option>
+              <option value="times">Times New Roman</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="readerSize">Text size <span id="readerSizeValue" class="muted"></span></label>
+            <input id="readerSize" type="range" min="14" max="24" step="1">
+          </div>
+
+          <div>
+            <label for="readerLineHeight">Line spacing <span id="readerLineHeightValue" class="muted"></span></label>
+            <input id="readerLineHeight" type="range" min="1.35" max="2.00" step="0.05">
+          </div>
+
+          <div>
+            <label for="readerWidth">Reading width <span id="readerWidthValue" class="muted"></span></label>
+            <input id="readerWidth" type="range" min="640" max="1100" step="20">
+          </div>
+
+          <div>
+            <label for="readerSpacing">Section spacing <span id="readerSpacingValue" class="muted"></span></label>
+            <input id="readerSpacing" type="range" min="8" max="30" step="1">
+          </div>
+        </div>
+
+        <div class="row section">
+          <button class="btn secondary preset" data-preset="compact">Compact</button>
+          <button class="btn secondary preset" data-preset="comfortable">Comfortable</button>
+          <button class="btn secondary preset" data-preset="large">Large reading</button>
+          <button class="btn" id="saveReading">Save appearance</button>
+        </div>
+
+        <div class="reader-preview analysis-content section">
+          <h3>🔥 Reading preview</h3>
+          <p>A useful summary should be easy to scan quickly, but comfortable enough to read for twenty minutes without feeling visually cramped.</p>
+          <div class="item"><b>💰 Money opportunity</b><br>Turn recurring insights into reusable systems, offers, and experiments rather than treating each video as disposable entertainment.</div>
+          <div class="item quote">“Exact quotes stay visually distinct from the AI's interpretation.”</div>
+        </div>
+        <div id="readingMsg" class="status section">Adjust the controls to preview instantly.</div>
+      </div>
+    </div>
+  </div>
+  <script src="settings.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>YouTube Brain Queue</title><link rel="stylesheet" href="styles.css"><script src="prefs.js" defer></script></head><body><div class="wrap">
+<div class="toolbar"><button class="btn secondary" id="library">Library</button><button class="btn secondary" id="settings">Settings</button></div>
+<div class="panel"><h1>⏳ Watch Later Queue</h1><p class="muted">Import your YouTube Watch Later list, keep only one record per video, and analyze the oldest saved items first. YouTube watch history is ignored.</p>
+<div class="grid4"><div><div id="importedCount" class="kpi">0</div><div class="muted">currently in Watch Later</div></div><div><div id="pendingCount" class="kpi">0</div><div class="muted">unanalyzed</div></div><div><div id="analyzedCount" class="kpi">0</div><div class="muted">analyzed</div></div><div><div id="failedCount" class="kpi">0</div><div class="muted">failed</div></div></div></div>
+
+<div class="panel"><div class="row"><button class="btn" id="sync">🔄 Sync Watch Later</button><label class="inline-field">Depth<select id="depth"><option value="quick">Quick</option><option value="deep" selected>Deep</option><option value="exhaustive">Exhaustive</option></select></label><label class="inline-field">Batch<select id="batchCount"><option value="1">Next 1</option><option value="5" selected>Next 5</option><option value="10">Next 10</option><option value="25">Next 25</option><option value="all">All pending</option></select></label><button class="btn" id="start">▶ Analyze batch</button><button class="btn secondary" id="pause" disabled>⏸ Pause</button></div>
+<div id="queueStatus" class="status section">Ready.</div><div class="progress-shell section"><div id="progressBar" class="progress-bar"></div></div><div id="syncMeta" class="muted section"></div></div>
+
+<div id="queueList" class="queue-list"></div>
+</div><script src="db.js"></script><script src="gemini.js"></script><script src="queue.js"></script></body></html>

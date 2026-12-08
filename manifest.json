@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Brain",
+  "version": "0.3.1",
+  "description": "Analyze YouTube videos with Gemini and build a private local knowledge library.",
+  "permissions": ["storage", "unlimitedStorage", "tabs", "sidePanel", "scripting"],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://youtu.be/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "action": {"default_title": "YouTube Brain"},
+  "side_panel": {"default_path": "sidepanel.html"},
+  "background": {"service_worker": "background.js"},
+  "options_page": "settings.html",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["watchlater.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

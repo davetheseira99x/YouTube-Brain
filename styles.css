@@ -1,0 +1,48 @@
+:root{
+  font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  color:#eaf0ff;
+  background:#0b1020;
+  color-scheme:dark;
+  --reader-font:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  --reader-size:17px;
+  --reader-line-height:1.65;
+  --reader-width:900px;
+  --reader-spacing:18px;
+}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#0b1020,#11172a);min-height:100vh}.wrap{max-width:1100px;margin:auto;padding:18px}.settings-wrap{max-width:980px}.panel{background:#151c32;border:1px solid #293453;border-radius:18px;padding:16px;margin-bottom:14px;box-shadow:0 10px 30px #0004}h1,h2,h3{margin:0 0 10px}h1{font-size:22px}.muted{color:#94a3c7;font-size:13px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.btn{appearance:none;border:0;border-radius:12px;padding:11px 14px;font-weight:700;background:#7c5cff;color:white;cursor:pointer}.btn.secondary{background:#25304e}.btn.danger{background:#8d3345}.btn:disabled{opacity:.5;cursor:not-allowed}input,select,textarea{width:100%;background:#0e1528;color:#edf3ff;border:1px solid #34405f;border-radius:10px;padding:10px}input[type="range"]{padding:7px 0;background:transparent;border:0}textarea{min-height:100px}.status{padding:10px;border-radius:10px;background:#10182c;font-size:13px;white-space:pre-wrap}.badge{display:inline-block;padding:4px 8px;border-radius:999px;background:#263052;color:#cbd7ff;font-size:12px;margin:3px}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}.card{background:#121a2e;border:1px solid #2b3655;border-radius:14px;padding:14px;cursor:pointer}.card:hover{border-color:#7c5cff}.card h3{font-size:15px}.section{margin-top:16px}.item{padding:10px 0;border-bottom:1px solid #26304c}.item:last-child{border:0}.quote{font-style:italic;border-left:3px solid #7c5cff;padding-left:12px}.toolbar{display:flex;gap:8px;margin-bottom:14px;position:sticky;top:0;background:#0b1020;padding:10px 0;z-index:3}.toolbar input{flex:1;min-width:250px}.filter-select{width:auto;min-width:210px}.hidden{display:none}.spinner{display:inline-block;width:16px;height:16px;border:2px solid #fff4;border-top-color:#fff;border-radius:50%;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}a{color:#a996ff}.small{font-size:12px}.titleline{font-size:14px;font-weight:700;line-height:1.35}.kpi{font-size:24px;font-weight:800}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.settings-section{margin-top:26px;padding-top:22px;border-top:1px solid #293453}.settings-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:16px}.settings-grid label,label{display:block;margin-bottom:7px;font-size:13px;font-weight:700}.reader-preview{background:#0f172b;border:1px dashed #3c4a70;border-radius:14px;padding:18px}.analysis-content{font-family:var(--reader-font);font-size:var(--reader-size);line-height:var(--reader-line-height)}.analysis-content>*{max-width:var(--reader-width)}.analysis-content .analysis-section{margin-top:var(--reader-spacing);padding-top:var(--reader-spacing);border-top:1px solid #2a3553}.analysis-content .analysis-section:first-of-type{border-top:0}.analysis-content p{margin:8px 0}.analysis-content h2{font-size:1.13em;line-height:1.35}.analysis-content h3{font-size:1em;margin-top:16px}.analysis-content ul{padding-left:1.25em}.analysis-content li{margin:.4em 0}.video-heading{max-width:var(--reader-width);line-height:1.3}.detail-actions{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:14px}.rankline,.signal-head{display:flex;gap:10px;justify-content:space-between;align-items:flex-start}.importance{white-space:nowrap;font-size:12px;background:#263052;padding:3px 7px;border-radius:999px;color:#d8e0ff}.signal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}.signal{background:#10182c;border:1px solid #2d3858;border-radius:12px;padding:11px;margin:7px 0}.signal-type{font-weight:800}.mini-signal{font-size:12px;padding:7px 8px;margin-top:6px;border-radius:8px;background:#10182c;border:1px solid #263250;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.signal-critical{border-left:4px solid #ff765d}.signal-money{border-left:4px solid #74d680}.signal-mental{border-left:4px solid #bd8cff}.signal-tool{border-left:4px solid #83b7ff}.signal-strategy{border-left:4px solid #f1c861}.signal-quote-signal{border-left:4px solid #a78bfa}.signal-warning{border-left:4px solid #ff9b73}.signal-action{border-left:4px solid #5fd6cc}.signal-filler{opacity:.75}.signal-section{margin-bottom:20px}@media(max-width:750px){.grid2,.grid3,.settings-grid{grid-template-columns:1fr}.toolbar{flex-wrap:wrap}.filter-select{width:100%}.signal-grid{grid-template-columns:1fr}}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.spread{justify-content:space-between}.inline-field{display:flex;align-items:center;gap:8px;margin:0;font-size:12px}.inline-field select{width:auto;min-width:110px}.queue-list{display:flex;flex-direction:column;gap:9px}.queue-item{display:grid;grid-template-columns:42px 160px minmax(220px,1fr) 110px 180px;gap:12px;align-items:center;background:#121a2e;border:1px solid #2b3655;border-radius:14px;padding:10px}.queue-item.historical{opacity:.7}.queue-index{text-align:center;font-size:18px;font-weight:800;color:#8fa1cd}.queue-thumb{width:160px;aspect-ratio:16/9;object-fit:cover;border-radius:9px;background:#0c1221}.queue-main{min-width:0}.queue-title{display:block;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:none;color:#eaf0ff}.queue-actions{display:flex;gap:7px;justify-content:flex-end}.queue-actions .btn{padding:8px 10px;font-size:12px}.queue-status{font-size:12px;font-weight:800;padding:6px 9px;border-radius:999px;text-align:center;background:#27314d}.queue-status.analyzed{background:#1f5539}.queue-status.failed{background:#713443}.queue-status.analyzing{background:#63531e}.queue-error{font-size:11px;color:#ff9f9f;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.progress-shell{height:8px;background:#0c1221;border-radius:999px;overflow:hidden}.progress-bar{height:100%;width:0;background:#7c5cff;transition:width .2s ease}@media(max-width:900px){.grid4{grid-template-columns:1fr 1fr}.queue-item{grid-template-columns:36px 110px 1fr}.queue-thumb{width:110px}.queue-status,.queue-actions{grid-column:3}.queue-actions{justify-content:flex-start}}@media(max-width:600px){.grid4{grid-template-columns:1fr 1fr}.queue-item{grid-template-columns:30px 90px 1fr}.queue-thumb{width:90px}.inline-field{width:100%}.inline-field select{flex:1}}
+
+/* v0.3.1 — always show the complete YouTube title without ellipsis/read-more treatment. */
+.video-card-title{
+  font-size:13px!important;
+  line-height:1.25;
+  font-weight:800;
+  white-space:normal;
+  overflow:visible;
+  text-overflow:clip;
+  overflow-wrap:anywhere;
+}
+.video-heading{
+  font-size:16px!important;
+  line-height:1.28;
+  white-space:normal;
+  overflow:visible;
+  text-overflow:clip;
+  overflow-wrap:anywhere;
+}
+.queue-title{
+  font-size:12px;
+  line-height:1.25;
+  white-space:normal!important;
+  overflow:visible!important;
+  text-overflow:clip!important;
+  overflow-wrap:anywhere;
+}
+#videoTitle{
+  font-size:13px;
+  line-height:1.25;
+  white-space:normal;
+  overflow:visible;
+  text-overflow:clip;
+  overflow-wrap:anywhere;
+}
